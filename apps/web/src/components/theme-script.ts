@@ -1,0 +1,1 @@
+export const themeInitScript = `try{var d=document.documentElement,p=localStorage.getItem("site-profile"),m=localStorage.getItem("site-mode");if(p==="lavender"||p==="forest"||p==="amber")d.dataset.profile=p;if(m==="dark"||m==="light")d.dataset.mode=m}catch(e){}`;

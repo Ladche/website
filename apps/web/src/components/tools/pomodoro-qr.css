@@ -1,0 +1,20 @@
+.tool-pomodoro .pomodoro-timer { font-size: clamp(3rem, 17vw, 7rem); overflow-wrap: anywhere; }
+.tool-pomodoro .pomodoro-cycles { text-align: center; }
+.tool-pomodoro .pomodoro-controls { justify-content: center; }
+.tool-pomodoro .pomodoro-controls button,
+.tool-qr .qr-actions button { min-height: 44px; min-width: 44px; flex: 1 1 8rem; }
+.tool-pomodoro input:not([type="checkbox"]),
+.tool-qr select,
+.tool-qr input:not([type="color"]):not([type="range"]),
+.tool-qr textarea { min-height: 44px; width: 100%; max-width: 100%; box-sizing: border-box; }
+.tool-pomodoro .check-row { display: flex; align-items: center; gap: .6rem; min-height: 44px; font-weight: 500; }
+.tool-pomodoro .check-row input,
+.tool-pomodoro .check-row input[type="checkbox"] { width: 1.5rem; height: 1.5rem; flex: none; }
+.tool-qr input[type="color"] { width: 100%; min-width: 44px; min-height: 44px; }
+.tool-qr input[type="range"] { width: 100%; min-height: 44px; }
+.tool-qr .qr-preview { padding: max(.75rem, env(safe-area-inset-left)); }
+.tool-qr .qr-preview img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
+/* The preview is always white, so theme-dependent muted text (light in dark mode) would be unreadable. */
+.tool-qr .qr-preview p { color: #555; }
+.tool-qr .qr-actions, .tool-pomodoro .pomodoro-controls { padding-bottom: env(safe-area-inset-bottom); }
+.tool-qr .card, .tool-pomodoro .card { min-width: 0; }

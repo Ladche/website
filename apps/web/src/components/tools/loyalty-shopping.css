@@ -1,0 +1,48 @@
+.ls-tool { min-width: 0; }
+.ls-tool button, .ls-tool .button, .ls-tool select, .ls-tool input:not([type="checkbox"]):not([type="file"]) { min-height: 44px; max-width: 100%; }
+.ls-tool input:not([type="checkbox"]):not([type="file"]), .ls-tool select { width: 100%; font-size: 1rem; }
+.ls-tool .row > input:not([type="checkbox"]) { flex: 1 1 12rem; min-width: 0; }
+.ls-tool .row > select { flex: 1 1 12rem; min-width: 0; }
+.ls-tool .card { min-width: 0; overflow-wrap: anywhere; }
+.ls-tool .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.ls-check { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; }
+.ls-check input[type="checkbox"] { width: 1.5rem; height: 1.5rem; flex: none; }
+.ls-file { position: relative; cursor: pointer; }
+.ls-file:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+.ls-file input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 0; }
+.ls-fav { min-width: 44px; flex: none; font-size: 1.4rem; line-height: 1; }
+.ls-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: .5rem; }
+.ls-card-head h3 { margin: 0; min-width: 0; }
+.ls-show { width: 100%; min-height: 52px; font-size: 1.05rem; }
+.ls-confirm { border: 1px solid var(--warm); border-radius: .75rem; padding: .75rem; display: grid; gap: .6rem; }
+.ls-item { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .35rem .7rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid var(--border); }
+.ls-item.done .ls-item-text { text-decoration: line-through; color: var(--muted); }
+.ls-item-text { min-width: 0; overflow-wrap: anywhere; min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 0 .25rem; cursor: pointer; }
+.ls-item-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .5rem; }
+.ls-item-actions button { min-width: 44px; flex: 1 1 auto; }
+.ls-list { list-style: none; margin: 0; padding: .5rem 1rem; }
+.ls-list-header { display: grid; gap: .6rem; }
+.ls-dialog-backdrop { position: fixed; z-index: 50; inset: 0; background: rgb(0 0 0 / 85%); display: flex; align-items: stretch; justify-content: center; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); overflow: hidden; }
+.ls-dialog { width: min(760px, 100%); min-width: 0; max-width: 100%; height: 100%; max-height: 100vh; max-height: 100dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--surface-raised, var(--surface)); border: 1px solid var(--border); padding: 1rem; display: flex; flex-direction: column; gap: .8rem; }
+.ls-dialog > * { min-width: 0; flex-shrink: 0; }
+.ls-dialog-top { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+.ls-dialog-top h2 { margin: 0; font-size: 1.4rem; min-width: 0; overflow-wrap: anywhere; }
+.ls-dialog-top button { flex: none; }
+.ls-code { background: #fff; color: #000; border-radius: .8rem; padding: .75rem; display: flex; align-items: center; justify-content: center; flex: 1 0 auto; min-height: 12rem; }
+/* Bound the width by both axes, then let the media keep its intrinsic aspect ratio. */
+.ls-code-media { min-width: 0; flex: none; width: min(100%, 560px, calc(70dvh * var(--ls-code-ratio))); }
+.ls-code img, .ls-code canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.ls-code img.ls-photo { image-rendering: auto; }
+.ls-code-text { font-family: ui-monospace, monospace; overflow-wrap: anywhere; text-align: center; font-size: 1.1rem; }
+.ls-tabs > button { flex: 1 1 10rem; }
+.cmp-row { padding: .9rem; }
+.cmp-result-row { grid-template-columns: minmax(0, 1fr); }
+.cmp-badge { display: inline-block; padding: .15rem .5rem; border-radius: .4rem; background: var(--accent-strong); color: #151620; font-size: .85rem; font-weight: 700; }
+:root[data-mode="light"] .cmp-badge { color: #fff; }
+@media (min-width: 700px) {
+  .ls-dialog-backdrop { align-items: center; padding: 1rem; }
+  .ls-dialog { height: auto; max-height: min(92dvh, 900px); border-radius: 1.1rem; }
+  .ls-item { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .ls-item-actions { grid-column: auto; flex-wrap: nowrap; }
+  .ls-item-actions button { flex: none; }
+}
