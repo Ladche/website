@@ -115,8 +115,8 @@ export const portfolio = {
     cs: "Software Development Intern · Student informatiky",
   },
   biography: {
-    en: "Computer Science undergraduate at the Faculty of Mathematics and Physics, Charles University, and Software Development Intern at onsemi. Focused on React and TypeScript web applications, distributed data systems, and mathematical optimization.",
-    cs: "Student bakalářského oboru Informatika na Matematicko-fyzikální fakultě Univerzity Karlovy a Software Development Intern ve společnosti onsemi. Věnuji se vývoji webových aplikací v Reactu a TypeScriptu, distribuovaným datovým systémům a matematické optimalizaci.",
+    en: "Computer Science undergraduate at the Faculty of Mathematics and Physics, Charles University, and Software Development Intern at Onsemi. Focused on React and TypeScript web applications, distributed data systems, and optimization.",
+    cs: "Student bakalářského oboru Informatika na Matematicko-fyzikální fakultě Univerzity Karlovy a Software Development Intern ve společnosti Onsemi. Věnuji se vývoji webových aplikací v Reactu a TypeScriptu, distribuovaným datovým systémům a optimalizaci.",
   },
   contact: {
     email: "noreflection@atomicmail.io",
@@ -163,7 +163,7 @@ export const portfolio = {
     en: [
       {
         role: "Software Development Intern",
-        company: "onsemi",
+        company: "Onsemi",
         period: "Jul 2025 – Present",
         bullets: [
           "Develop and extend a React web application using TypeScript and JavaScript as part of a development team.",
@@ -173,7 +173,7 @@ export const portfolio = {
       },
       {
         role: "Data Architecture and Governance Intern",
-        company: "onsemi",
+        company: "Onsemi",
         period: "Jul 2024 – Jul 2025",
         bullets: [
           "Analyzed the behavior and performance of Apache Kafka distributed systems and built Grafana dashboards for operational metrics.",
@@ -185,7 +185,7 @@ export const portfolio = {
     cs: [
       {
         role: "Software Development Intern",
-        company: "onsemi",
+        company: "Onsemi",
         period: "07/2025 – současnost",
         bullets: [
           "Vývoj a rozšiřování webové aplikace v Reactu, TypeScriptu a JavaScriptu v týmu vývojářů.",
@@ -195,7 +195,7 @@ export const portfolio = {
       },
       {
         role: "Data Architecture and Governance Intern",
-        company: "onsemi",
+        company: "Onsemi",
         period: "07/2024 – 07/2025",
         bullets: [
           "Analýza chování a výkonu distribuovaných systémů nad Apache Kafka a tvorba dashboardů v Grafaně.",
@@ -216,6 +216,46 @@ export const portfolio = {
       { label: "Frontend a nástroje", items: "React, Git, Docker, Jira" },
       { label: "Systémy a data", items: "Apache Kafka, Kubernetes, Grafana, Snowflake, REST API" },
     ] as SkillGroup[],
+  },
+  cvSkills: {
+    en: [
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Julia (Thesis)",
+      "Python",
+      "C# (Introductory coursework)",
+      "React",
+      "Git",
+      "Docker",
+      "Jira",
+      "Apache Kafka (monitoring and analysis)",
+      "Kubernetes (monitoring and troubleshooting)",
+      "Grafana",
+      "Snowflake",
+      "REST APIs",
+    ],
+    cs: [
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Julia (bakalářská práce)",
+      "Python",
+      "C# (úvodní předmět)",
+      "React",
+      "Git",
+      "Docker",
+      "Jira",
+      "Apache Kafka (monitoring a analýza)",
+      "Kubernetes (monitoring a řešení problémů)",
+      "Grafana",
+      "Snowflake",
+      "REST API",
+    ],
+  },
+  certifications: {
+    en: ["Cambridge C1 Advanced (CAE), Mar 2024"],
+    cs: ["Cambridge C1 Advanced (CAE), 03/2024"],
   },
   featuredActivities: {
     en: [
@@ -267,12 +307,12 @@ export const portfolio = {
   },
   experience: {
     en: [
-      "Software Development Intern · onsemi (Jul 2025 – Present)",
-      "Data Architecture and Governance Intern · onsemi (Jul 2024 – Jul 2025)",
+      "Software Development Intern · Onsemi (Jul 2025 – Present)",
+      "Data Architecture and Governance Intern · Onsemi (Jul 2024 – Jul 2025)",
     ],
     cs: [
-      "Software Development Intern · onsemi (07/2025 – současnost)",
-      "Data Architecture and Governance Intern · onsemi (07/2024 – 07/2025)",
+      "Software Development Intern · Onsemi (07/2025 – současnost)",
+      "Data Architecture and Governance Intern · Onsemi (07/2024 – 07/2025)",
     ],
   },
   languages: {

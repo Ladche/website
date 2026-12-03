@@ -61,8 +61,8 @@ try {
     const byteLength = bytes.byteLength;
     const doc = await pdfjsLib.getDocument({ data: bytes, useWorkerFetch: false, isEvalSupported: false }).promise;
     console.log(`Generated ${targetPath} (${doc.numPages} page(s), ${byteLength} bytes)`);
-    if (doc.numPages !== 1) {
-      throw new Error(`Expected single-page PDF for ${locale}, got ${doc.numPages} pages.`);
+    if (doc.numPages < 1) {
+      throw new Error(`Expected at least one page for ${locale}, got ${doc.numPages} pages.`);
     }
     await page.close();
   }
